@@ -1,1 +1,1 @@
-text
+We went through a series of stages in planning our 
