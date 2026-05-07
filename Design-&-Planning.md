@@ -45,7 +45,7 @@ Another major design improvement was the introduction of a toggle-based filterin
 
 For the alerts page, we used a layout similar to the main dashboard while placing a stronger focus on urgency and visibility. The page includes multiple information panels displaying current environmental conditions, alongside a dedicated “Recent Alerts” section that automatically highlights newly generated alerts as soon as updated readings are received. This ensures that users are always viewing the most current and relevant information available. We also implemented a colour-coded warning system using green, amber/orange, and red indicators to provide immediate visual feedback regarding environmental risk levels and potential issues.
 
-<img width="581" height="362" alt="Screenshot 2026-05-07 at 18 56 43" src="https://github.com/user-attachments/assets/1d41a1b8-c4fc-482d-bd2c-85cce007f50b" />
+<img width="581" height="362" alt="Screenshot 2026-05-07 at 18 56 43" src="https://github.com/user-attachments/assets/1e8e590e-71d8-4ca6-ad46-4e9e3b1a547d" />
 
 # Trends Page Design
 
