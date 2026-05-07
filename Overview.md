@@ -1,17 +1,12 @@
-Success Criteria
-
+### Success Criteria
 
 | Criterion| Weight   | 
 |----------|----------|
-| Requirements Gathering and NeedsFinding | [8] | 
-| UX & UI Design                          | [7] | 
-| Meeting Notes                           | [2] |
-| Use of Git & GitHub                     | [3] | 
-| Coding Standards                        | [10]|
-| Row 2 A  | Row 2 B  |
-| Row 1 A  | Row 1 B  | 
-| Row 2 A  | Row 2 B  | 
-| Row 1 A  | Row 1 B  |
-| Row 2 A  | Row 2 B  |
-| Row 1 A  | Row 1 B  |
-| Row 2 A  | Row 2 B  |
+| Requirements Gathering and Needs Finding | [8] | 
+| UX & UI Design                           | [7] | 
+| Meeting Notes                            | [2] |
+| Use of Git & GitHub                      | [3] | 
+| Coding Standards                         | [10]|
+| Testing                                  | [10]|
+| Functionality                            | [20]| 
+| UX                                       | [10]| 
