@@ -1,1 +1,1 @@
-Welcome to the COIL6 wiki!
+Welcome to the COIL6 Wiki!
