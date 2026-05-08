@@ -31,7 +31,7 @@
 
  - Agreed to schedule regular weekly meetings 
 
-** Weekly Meeting Times: **
+**Weekly Meeting Times:**
 
  - Mondays: 11:00am – 13:00pm 
 
@@ -45,11 +45,43 @@
 
  - Discussed importance of: 
 
-&nbsp - Clear task allocation 
+     - Clear task allocation 
 
-&nbsp - Keeping meeting minutes 
+     - Keeping meeting minutes 
 
-&nbsp - Completing weekly diaries on time 
+     - Completing weekly diaries on time 
+
+### Actions Before Next Meeting
+
+**Everyone agreed to:** 
+
+ - Create a personal project plan outlining: 
+
+      - Proposed environmental focus 
+
+      - Initial feature ideas 
+
+      - Possible extensions 
+
+ - Review project brief in more detail 
+
+ - Come prepared to discuss and finalise: 
+
+      - Environmental focus 
+
+      - Initial personas 
+
+      - Initial user stories 
+
+### Next Meeting Agenda: 
+
+ - Finalise environmental focus 
+
+ - Begin drafting personas 
+
+ - Begin drafting user stories 
+
+ - Discuss initial task breakdown 
 
 ## 26th February
 
