@@ -27,7 +27,7 @@ Security tests were also included, verifying that the API handles edge cases gra
 
 ## CI/CD
 
-A GitHub Actions workflow ([.github/workflows/test.yml](https://github.com/Owais-Mahmood/COIL6/blob/claude/read-repo-lHwjt/.github/workflows/test.yml)) was configured to run the full test suite automatically on every push to any branch. This ensures that all 26 tests (unit and integration) are executed against the latest code whenever changes are pushed, providing continuous verification throughout the remainder of the project.CI/CD
+A GitHub Actions workflow ([.github/workflows/test.yml](https://github.com/Owais-Mahmood/COIL6/blob/claude/read-repo-lHwjt/.github/workflows/test.yml)) was configured to run the full test suite automatically on every push to any branch. This ensures that all 26 tests (unit and integration) are executed against the latest code whenever changes are pushed, providing continuous verification throughout the remainder of the project.
 
 
 # Frontend Manual Testing
