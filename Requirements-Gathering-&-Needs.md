@@ -214,7 +214,7 @@ As a farmer, I can view simple summaries of water quality data, so that I can qu
 
 ## Persona 03: 
 
-### Context and Role:** 
+### Context and Role:
 
 **Name:** Iminathi Nkosi 
 
@@ -326,323 +326,311 @@ As a local government official, I can monitor water quality trends of a particul
 
 ## Persona 04: 
 
-Context and Role: 
+### Context and Role: 
 
-Name: Martha Mokoena 
+**Name:** Martha Mokoena 
 
-Age: 35 
+**Age:** 35 
 
-Situation:  Martha lives with her husband and her two children in the suburban area of Durban. She manages her household, while also working at her local grocery store during school hours. 
+### Situation:  
 
-Context:   
+Martha lives with her husband and her two children in the suburban area of Durban. She manages her household, while also working at her local grocery store during school hours. 
+
+### Context:   
 
 During her day-to-day life, Martha requires safe clean water for drinking, cooking, personal hygiene and cleaning. She doesn't have much knowledge on water quality and is used to having to find out water safety via local news or not at all. She worries for her family, as often a report about water quality comes too late. Last year her daughter got sick, so she wants to feel comfortable that the water she and her family use is safe. 
 
- 
+### Pain Points: 
 
-Pain Points: 
+* Lives with constant uncertainty about whether tap water is safe to drink 
 
-Lives with constant uncertainty about whether tap water is safe to drink 
+* Information about water quality cannot always be trusted 
 
-Information about water quality cannot always be trusted 
+* Sometimes misses news about drops in quality 
 
-Sometimes misses news about drops in quality 
+* Is worried about her family catching diseases or infections  
 
-Is worried about her family catching diseases or infections  
+* Doesn’t always understand the data that the news provides 
 
-Doesn’t always understand the data that the news provides 
+* Can’t always afford to buy tap alternatives such as bottled water 
 
-Can’t always afford to buy tap alternatives such as bottled water 
+* Has no way of knowing which specific water quality metric is unsafe or what that means for her family’s health in plain terms  
 
-Has no way of knowing which specific water quality metric is unsafe or what that means for her family’s health in plain terms  
+* Relies on the news, which is often delayed, meaning by the time she has heard about a problem the damage may have already been done 
 
-Relies on the news, which is often delayed, meaning by the time she has heard about a problem the damage may have already been done 
+### Goals and Success: 
 
- 
+**Primary Goal:** Have instant access to water safety data which can be easily understood by all people to keep her and her family healthy and safe 
 
-Goals and Success: 
+### Success Looks Like: 
 
-Primary Goal: Have instant access to water safety data which can be easily understood by all people to keep her and her family healthy and safe 
+* Trustworthy alerts specific to where she lives and works 
 
-Success Looks Like: 
+* Clear colour-coded indicators on water safety (green for safe, yellow for moderate and red for critical) so she immediately knows whether the water is safe without needing to interpret any numbers 
 
-Trustworthy alerts specific to where she lives and works 
+* Alerts when any water quality metric at her nearest monitoring site becomes unsafe, so she is informed as soon as a problem is detected rather than hearing about it through the news 
 
-Clear colour-coded indicators on water safety (green for safe, yellow for moderate and red for critical) so she immediately knows whether the water is safe without needing to interpret any numbers 
+* Plain language verdict messages on the dashboard that clearly state whether the water is currently safe to use, has moderate concerns or is unsafe, meaning no technical background to understand is required. 
 
-Alerts when any water quality metric at her nearest monitoring site becomes unsafe, so she is informed as soon as a problem is detected rather than hearing about it through the news 
+* Access to the information page which explains in simple language what each metric means and why it matters for drinking water safety, with visual scale bars showing where the current reading sits 
 
-Plain language verdict messages on the dashboard that clearly state whether the water is currently safe to use, has moderate concerns or is unsafe, meaning no technical background to understand is required. 
+* Easy to navigate webpage for people who are not too familiar with technology 
 
-Access to the information page which explains in simple language what each metric means and why it matters for drinking water safety, with visual scale bars showing where the current reading sits 
+* Can view the alerts page to see a history of recent unsafe readings and understand how frequently problems have been occurring at her nearest site 
 
-Easy to navigate webpage for people who are not too familiar with technology 
+### Constraints & Non-Goals: 
 
-Can view the alerts page to see a history of recent unsafe readings and understand how frequently problems have been occurring at her nearest site 
+### Constraints: 
 
- 
+* Doesn’t understand complex scientific data 
 
-Constraints & Non-Goals: 
+* Has minimal experience using technology 
 
-Constraints: 
+* Has limited time and money  
 
-Doesn’t understand complex scientific data 
+* Needs information to be instantly readable at a glance. 
 
-Has minimal experience using technology 
+### Non-Goals: 
 
-Has limited time and money  
+* Does not need overly detailed data 
 
-Needs information to be instantly readable at a glance. 
+* Does not need data outside of her own area 
 
-Non-Goals: 
+* Does not need to export data or produce reports, she just wants a clear answer on whether the water is safe right now 
 
-Does not need overly detailed data 
+* Does not need a predictive model. A status and recent alert history is sufficient for her to make decisions about water use 
 
-Does not need data outside of her own area 
+* Does not need a complex dashboard built for experienced tech users 
 
-Does not need to export data or produce reports, she just wants a clear answer on whether the water is safe right now 
-
-Does not need a predictive model. A status and recent alert history is sufficient for her to make decisions about water use 
-
-Does not need a complex dashboard built for experienced tech users 
-
-Instead, Martha wants a simple dashboard that gives her only the data relevant to her nearest monitoring site, laid out in an easy-to-read way using colour-coded status indicators and plain-language verdict messages. This means she and others who lack technical knowledge can instantly understand whether their water is safe without needing any background in water quality. 
+**Instead**, Martha wants a simple dashboard that gives her only the data relevant to her nearest monitoring site, laid out in an easy-to-read way using colour-coded status indicators and plain-language verdict messages. This means she and others who lack technical knowledge can instantly understand whether their water is safe without needing any background in water quality. 
 
  
-User Stories and Acceptance Criteria 
+### User Stories and Acceptance Criteria 
 
 As a local resident, I can check water quality readings at my nearest monitoring site, so I feel safe drinking, washing and carrying out tasks in my day-to-day life. 
 
-AC1 - View Site Status: Given I open the dashboard and select the monitoring site closest to my area using the site toggle, when the page loads, I can immediately see a colour-coded verdict strip clearly stating whether the water at that site is currently safe to use, has moderate concerns or is unsafe. This means I get an instant answer without needing to read any numbers 
+**AC1 - View Site Status:** Given I open the dashboard and select the monitoring site closest to my area using the site toggle, when the page loads, I can immediately see a colour-coded verdict strip clearly stating whether the water at that site is currently safe to use, has moderate concerns or is unsafe. This means I get an instant answer without needing to read any numbers 
 
-AC2 – Understand Each Metric Simply: Given I want to know more about what is in the water, when I view the dashboard or information page, each water quality metric is displayed with a colour-coded status badge and a plain language label (e.g. healthy, moderate or critical) so I understand whether each aspect of the water is safe without needing scientific knowledge 
+**AC2 – Understand Each Metric Simply:** Given I want to know more about what is in the water, when I view the dashboard or information page, each water quality metric is displayed with a colour-coded status badge and a plain language label (e.g. healthy, moderate or critical) so I understand whether each aspect of the water is safe without needing scientific knowledge 
 
-AC3 – No Abnormalities: Given I lack knowledge in what the data means, when I view my dashboard I can clearly see that all the metrics for water quality lie in a safe region shown by green indicators, so I don't need to educate myself in what a healthy or unhealthy level is 
-
- 
+**AC3 – No Abnormalities:** Given I lack knowledge in what the data means, when I view my dashboard I can clearly see that all the metrics for water quality lie in a safe region shown by green indicators, so I don't need to educate myself in what a healthy or unhealthy level is 
 
 As a local resident, I can receive water safety alerts when the water quality in my area becomes dangerous, so I know when to avoid risks that could impact my health. 
 
-AC1 – Automatic Alerts: Given the water quality at my nearest monitoring site drops below levels that are safe, when a certain metric becomes abnormal and unsafe, the dashboard detects this change and displays a critical alert on the alerts page so I am informed as quickly as possible 
+**AC1 – Automatic Alerts:** Given the water quality at my nearest monitoring site drops below levels that are safe, when a certain metric becomes abnormal and unsafe, the dashboard detects this change and displays a critical alert on the alerts page so I am informed as quickly as possible 
 
-AC2 – Clear Severity Indicators: Given certain metrics in water are often unsatisfactory, when I check the alerts page I can see each active alert labelled as either moderate or critical with a colour-coded badge (e.g. yellow for moderate and red for critical) so I immediately understand how serious the situation is and whether my health is at immediate risk 
+**AC2 – Clear Severity Indicators:** Given certain metrics in water are often unsatisfactory, when I check the alerts page I can see each active alert labelled as either moderate or critical with a colour-coded badge (e.g. yellow for moderate and red for critical) so I immediately understand how serious the situation is and whether my health is at immediate risk 
 
-AC3 – Clear Guidance on Safety: Given the water quality at my nearest site becomes unsafe, when I view the dashboard, the verdict strip clearly states that the water is currently unsafe and should not be used. This gives me a direct and unambiguous message so I can make an immediate decision about water use for my family 
-
- 
+**AC3 – Clear Guidance on Safety:** Given the water quality at my nearest site becomes unsafe, when I view the dashboard, the verdict strip clearly states that the water is currently unsafe and should not be used. This gives me a direct and unambiguous message so I can make an immediate decision about water use for my family 
 
 As a local resident, I can view recent water quality trends at my nearest monitoring site, so I can gain an understanding of whether the quality has been consistently safe or is getting worse over time. 
 
-AC1 – Visualising Trends: Given past readings exist for a monitoring site, when I access the trends page and select a site, I can view a time-series graph showing how water quality readings have changed over time across selectable time periods (e.g. 24 hours, 7 days or 30 days) so I can see at a glance whether the water quality is stable or changing 
+**AC1 – Visualising Trends:** Given past readings exist for a monitoring site, when I access the trends page and select a site, I can view a time-series graph showing how water quality readings have changed over time across selectable time periods (e.g. 24 hours, 7 days or 30 days) so I can see at a glance whether the water quality is stable or changing 
 
-AC2 – Understanding Trend Direction: Given I want to know whether the water quality is getting better or worse, when I view the trends page, a trend direction indicator clearly shows whether the selected metric is currently stable, rising or falling, using plain language labels so I don't need to analyse the graph in detail myself 
+**AC2 – Understanding Trend Direction:** Given I want to know whether the water quality is getting better or worse, when I view the trends page, a trend direction indicator clearly shows whether the selected metric is currently stable, rising or falling, using plain language labels so I don't need to analyse the graph in detail myself 
 
-AC3 – Reviewing Recent Alert History: Given I want to check whether unsafe readings have been happening frequently at my nearest site, when I access the alerts page, I can view a list of recent alerts with timestamps showing when each unsafe reading occurred this means I can understand whether a problem was a one-off or part of a recurring pattern 
+**AC3 – Reviewing Recent Alert History:** Given I want to check whether unsafe readings have been happening frequently at my nearest site, when I access the alerts page, I can view a list of recent alerts with timestamps showing when each unsafe reading occurred this means I can understand whether a problem was a one-off or part of a recurring pattern 
 
- 
+## Persona 05: 
 
-Persona 05: 
+### Context and Role: 
 
-Context and Role: 
+**Name:** Thabo Nkosi 
 
-Name: Thabo Nkosi 
+**Age:** 45 
 
-Age: 45 
+### Situation:
+Thabo owns and manages a mid-sized food and beverage manufacturing business in the Johannesburg area of Gauteng, South Africa. He employs around 30 people and supplies local restaurants, hotels and supermarkets with packaged food products. 
 
-Situation: Thabo owns and manages a mid-sized food and beverage manufacturing business in the Johannesburg area of Gauteng, South Africa. He employs around 30 people and supplies local restaurants, hotels and supermarkets with packaged food products. 
+### Context: 
+Water is a core ingredient and cleaning agent in Thabo's production process as it is used in food preparation, equipment sterilisation and staff facilities. As a food producer, Thabo is legally required to meet strict health and safety standards set by the South African Bureau of Standards, meaning the quality of the water entering his facility directly impacts the safety of his products, the health of his employees and the reputation of his business. He currently has no reliable way of monitoring water quality in real time and relies on periodic manual testing, which is expensive, infrequent and often too slow to catch problems before they affect production. 
 
-Context: Water is a core ingredient and cleaning agent in Thabo's production process as it is used in food preparation, equipment sterilisation and staff facilities. As a food producer, Thabo is legally required to meet strict health and safety standards set by the South African Bureau of Standards, meaning the quality of the water entering his facility directly impacts the safety of his products, the health of his employees and the reputation of his business. He currently has no reliable way of monitoring water quality in real time and relies on periodic manual testing, which is expensive, infrequent and often too slow to catch problems before they affect production. 
+### Pain Points: 
 
- 
+* Has no real-time visibility into the quality of water being used in his production process 
 
-Pain Points: 
+* Manual water testing is costly and results takes days to return, by which point contaminated water may already have been used 
 
-Has no real-time visibility into the quality of water being used in his production process 
+* A contamination incident could result in a product recall, regulatory fines or reputational damage that threatens his entire business 
 
-Manual water testing is costly and results takes days to return, by which point contaminated water may already have been used 
+* Water quality problems at the local supply level are not always communicated to businesses in time to take preventative action 
 
-A contamination incident could result in a product recall, regulatory fines or reputational damage that threatens his entire business 
+* Does not have a dedicated environmental or health and safety officer meaning water quality monitoring falls on him personally on top of all other business responsibilities 
 
-Water quality problems at the local supply level are not always communicated to businesses in time to take preventative action 
-
-Does not have a dedicated environmental or health and safety officer meaning water quality monitoring falls on him personally on top of all other business responsibilities 
-
-Cannot always tell whether a drop in water quality is a one-off event of a recurring issue that requires a long-term operational change 
+* Cannot always tell whether a drop in water quality is a one-off event of a recurring issue that requires a long-term operational change 
 
  
 
-Goals and Success: 
+### Goals and Success: 
 
-Primary Goal: Have continuous, reliable and easy to interpret access to real-time water quality data for the monitoring sites closest to his business, so he can proactively protect the safety of his products, employees and business reputation as he is making fast, confident decisions about water use without needing to wait for costly manual test results. 
+**Primary Goal:** Have continuous, reliable and easy to interpret access to real-time water quality data for the monitoring sites closest to his business, so he can proactively protect the safety of his products, employees and business reputation as he is making fast, confident decisions about water use without needing to wait for costly manual test results. 
 
-Success Looks Like: 
+### Success Looks Like: 
 
-Can select the monitoring site nearest to his business and immediately see the current water quality status across all key metrics 
+* Can select the monitoring site nearest to his business and immediately see the current water quality status across all key metrics 
 
-Receives instant visual alerts when any water quality metric becomes unsafe so he can pause water dependent production processes before contaminated water affects his products 
+* Receives instant visual alerts when any water quality metric becomes unsafe so he can pause water dependent production processes before contaminated water affects his products 
 
-Can view trend graphs showing whether water quality at his nearest site has been consistently safe or has been deteriorating over recent days or weeks, helping him plan production schedules around known poor quality periods 
+* Can view trend graphs showing whether water quality at his nearest site has been consistently safe or has been deteriorating over recent days or weeks, helping him plan production schedules around known poor quality periods 
 
-Clear colour-coded status indicators and plain language verdict messages that allow him and his staff to understand the water safety situation immediately without needing scientific training 
+* Clear colour-coded status indicators and plain language verdict messages that allow him and his staff to understand the water safety situation immediately without needing scientific training 
 
-Can access the information page to understand what each metric means in the context of food safety (e.g. understanding why high turbidity or abnormal pH could affect product quality or employee health) 
+* Can access the information page to understand what each metric means in the context of food safety (e.g. understanding why high turbidity or abnormal pH could affect product quality or employee health) 
 
-Can review alert history ot build a picture of how frequently water quality problems occur at his nearest site, giving him evidence to justify investment in additional on-site water filtration on his business partners 
+* Can review alert history ot build a picture of how frequently water quality problems occur at his nearest site, giving him evidence to justify investment in additional on-site water filtration on his business partners 
 
- 
+### Constraints & Non-Goals: 
 
-Constraints & Non-Goals: 
+### Constraints: 
 
-Constraints: 
+* Runs a small to medium business with limited dedicated staff for environmental monitoring 
 
-Runs a small to medium business with limited dedicated staff for environmental monitoring 
+* Has no scientific background in water quality so needs information presented in business relevant and plain language terms 
 
-Has no scientific background in water quality so needs information presented in business relevant and plain language terms 
+* Cannot afford production downtime so needs to be alerted to problems as early as possible to minimise disruption 
 
-Cannot afford production downtime so needs to be alerted to problems as early as possible to minimise disruption 
+* Time poor so cannot spend significant time navigating a complex system when managing a business with many competing priorities 
 
-Time poor so cannot spend significant time navigating a complex system when managing a business with many competing priorities 
+### Non-Goals: 
 
-Non-Goals: 
+* Does not need to export raw data or produce formal scientific reports instead he needs fast actionable information not detailed analysis 
 
-Does not need to export raw data or produce formal scientific reports instead he needs fast actionable information not detailed analysis 
+* Does not need data from sites far outside his immediate area 
 
-Does not need data from sites far outside his immediate area 
+* Does not need a complex technical dashboard instead clarity and speed of information are more important than depth of data 
 
-Does not need a complex technical dashboard instead clarity and speed of information are more important than depth of data 
-
-Instead, Thabo needs a fast, simple and visually clear dashboard that shows him the current water quality status at his nearest monitoring site with instant alerts when readings become unsafe. This gives him the real-time visibility he needs to protect his products, his staff and his business without requiring any scientific or technical expertise to operate 
+**Instead**, Thabo needs a fast, simple and visually clear dashboard that shows him the current water quality status at his nearest monitoring site with instant alerts when readings become unsafe. This gives him the real-time visibility he needs to protect his products, his staff and his business without requiring any scientific or technical expertise to operate 
 
  
 
-User Stories and Acceptance Criteria 
+### User Stories and Acceptance Criteria 
 
 As a business owner, I can check the current water quality status at my nearest monitoring site, so that I can make fast decisions about whether it is safe to continue water-dependent production processes. 
 
-AC1 - View Current Site Status: Given I open the dashboard and select the monitoring site closest to my business using the site toggle, when the page loads, I can immediately see a colour-coded verdict strip clearly stating whether the water is currently safe, has moderate concerns or is unsafe, so I can make an immediate operational decision without needing to interpret raw data 
+**AC1 - View Current Site Status:** Given I open the dashboard and select the monitoring site closest to my business using the site toggle, when the page loads, I can immediately see a colour-coded verdict strip clearly stating whether the water is currently safe, has moderate concerns or is unsafe, so I can make an immediate operational decision without needing to interpret raw data 
 
-AC2 – Per Metric Status: Given I want to know which specific aspect of water quality is problematic, when I view the dashboard, each metric is displayed with a colour-coded status badge and plain language label so I can identify exactly which water quality variable is unsafe and assess whether it affects my specific production process 
+**AC2 – Per Metric Status:** Given I want to know which specific aspect of water quality is problematic, when I view the dashboard, each metric is displayed with a colour-coded status badge and plain language label so I can identify exactly which water quality variable is unsafe and assess whether it affects my specific production process 
 
-AC3 - No Active Issues: Given all water quality metrics at my nearest site are within safe limits, when I view the dashboard, all indicators show green healthy status so I can confidently continue production without concern 
+**AC3 - No Active Issues:** Given all water quality metrics at my nearest site are within safe limits, when I view the dashboard, all indicators show green healthy status so I can confidently continue production without concern 
 
  
 
 As a business owner, I can receive alerts when water quality at my nearest monitoring site becomes unsafe, so that I can take immediate action to protect my products and employees before contamination affects my business. 
 
-AC1 – Active Alert Display: Given a water quality reading at my nearest monitoring site exceeds a defined safety threshold, when I access the alerts page, the system displays an active alert row showing which metric is unsafe, the recorded value and how long ago the alert was triggered so I can assess the urgency immediately 
+**AC1 – Active Alert Display:** Given a water quality reading at my nearest monitoring site exceeds a defined safety threshold, when I access the alerts page, the system displays an active alert row showing which metric is unsafe, the recorded value and how long ago the alert was triggered so I can assess the urgency immediately 
 
-AC2 – Severity Clarity: Given I need to understand how serious the current situation is, when I view an active alert, it is clearly labelled as either moderate or critical with a colour-coded badge (yellow for moderate and red for critical) so I can decide whether to pause production entirely or simply monitor more closely. 
+**AC2 – Severity Clarity:** Given I need to understand how serious the current situation is, when I view an active alert, it is clearly labelled as either moderate or critical with a colour-coded badge (yellow for moderate and red for critical) so I can decide whether to pause production entirely or simply monitor more closely. 
 
-AC3 – Alert History for Business Planning: Given I want to understand how frequently water quality problems occur at my nearest site, when I access the alerts page, I can view a history of recent alerts with timestamps and a weekly breakdown, this gives me the evidence I need to justify investment in on-site water filtration to my business partners and insurers 
+**AC3 – Alert History for Business Planning:** Given I want to understand how frequently water quality problems occur at my nearest site, when I access the alerts page, I can view a history of recent alerts with timestamps and a weekly breakdown, this gives me the evidence I need to justify investment in on-site water filtration to my business partners and insurers 
 
  
 
 As a business owner, I can view water quality trends over time at my nearest monitoring site, so that I can identify recurring patterns of poor water quality and plan my production schedule accordingly. 
 
-AC1 – Time Series Graph: Given past readings exist for a monitoring site, when I access the trends page and select a site and metric, I can view a time-series graph of readings over selectable time periods (e.g. 24 hours, 7 days or 30 days) so I can see at a glance whether water quality has been consistently safe or has been fluctuating 
+**AC1 – Time Series Graph:** Given past readings exist for a monitoring site, when I access the trends page and select a site and metric, I can view a time-series graph of readings over selectable time periods (e.g. 24 hours, 7 days or 30 days) so I can see at a glance whether water quality has been consistently safe or has been fluctuating 
 
-AC2 – Trend Direction Indicator: Given I want to quickly understand whether water quality is improving or worsening without analysing the graph in detail, when I view the trends page, a trend direction indicator clearly shows whether the selected metric is currently stable, rising or falling in plain language so I can make a fast operational judgement 
+**AC2 – Trend Direction Indicator:** Given I want to quickly understand whether water quality is improving or worsening without analysing the graph in detail, when I view the trends page, a trend direction indicator clearly shows whether the selected metric is currently stable, rising or falling in plain language so I can make a fast operational judgement 
 
-AC3 – Site Comparison: Given I want to understand whether water quality problems are localised to one site or widespread across the area, when I view the trends page, the site comparison panel shows the current reading and status badge for all three monitoring sites simultaneously, helping me assess whether the issue is isolated or part of a broader regional water quality problem that may require longer term operational changes 
-
- 
-
-Persona 06: 
-
-Context and Role:  
-
-Name: Neo Learto 
-
-Age: 15 
-
-Situation: Neo a student in grade 9, lives at home and shares a computer with all 5 of his younger siblings and his 2 parents who are not technically skilled when working with their home computer. Living by a water-source flooding is part of life however often it comes unannounced and disrupts their day-to-day life.  
-
-Context:  Neo, the oldest child in the house, has more responsibilities than the rest of his siblings. This include drying items, barricading doors, and protecting valuables when a flood is coming and water is leaking into the house. He struggles at this task as when he is at school with no prior warning of water levels rising meaning he can't physically protect his house in real-time. 
-
-Pain Points: 
-
-Neo is unaware of future threats - he can only react to leaks as soon as they happen, there are no early flood warnings. 
-
-Neo is the only one in his house who is technically adept – meaning an intuitive interface is vital. 
-
-At the moment he can't categorise how the severity if increasing water levels, he just knows when flooding gets unmanageable 
-
-Impossible to see past behaviour and make predications of if the situation is worsening or improving. 
-
-Neo needs an easy-to-understand dashboard – where water level metrics are easy to access and self-explanatory. No need for further research and data analysis to understand threats. 
+**AC3 – Site Comparison:** Given I want to understand whether water quality problems are localised to one site or widespread across the area, when I view the trends page, the site comparison panel shows the current reading and status badge for all three monitoring sites simultaneously, helping me assess whether the issue is isolated or part of a broader regional water quality problem that may require longer term operational changes 
 
  
 
-Goals and Successes: 
+## Persona 06: 
 
-Primary Goal: An intuitive visual system that is easy to teach to other family members, where patterns and trends are easily traceable, live alerts are clear and important data can be located quickly. Neo’s just needs to get specific insights for a small target group (his own household) – so Neo should be able to access specific information from a specific water-monitoring site easily with few buttons clicks.   
+### Context and Role:  
 
-Success Looks Like: 
+**Name:** Neo Learto 
 
-A visual main dashboard with a nav-bar that is as easily traceable as it is teachable (explains the information you are reading) – can access different pages in as few steps as possible. 
+**Age:** 15 
 
-Trend mapping in graph form where you can easily see rising/falling values and categorise future behaviours based off past ones as well as anomalies. 
+### Situation: 
 
-An interface that even without a mouse you can speedily access all resources through keyboard accessibility functions. 
+Neo a student in grade 9, lives at home and shares a computer with all 5 of his younger siblings and his 2 parents who are not technically skilled when working with their home computer. Living by a water-source flooding is part of life however often it comes unannounced and disrupts their day-to-day life.  
 
-Clear indicators for active alerts that require immediate attention. 
+### Context:  
 
-Easy navigation to a specific site, specific time period, specific location in the water source. 
+Neo, the oldest child in the house, has more responsibilities than the rest of his siblings. This include drying items, barricading doors, and protecting valuables when a flood is coming and water is leaking into the house. He struggles at this task as when he is at school with no prior warning of water levels rising meaning he can't physically protect his house in real-time. 
 
-Constraints and Non-Goals: 
+### Pain Points: 
 
-Constraints: 
+* Neo is unaware of future threats - he can only react to leaks as soon as they happen, there are no early flood warnings. 
 
-Restricted technology usage – he is sharing one computer with all members of his household. Difficult to access data quickly. 
+* Neo is the only one in his house who is technically adept – meaning an intuitive interface is vital. 
 
-He is the most technical skilled in his household – needs a webpage that is not only understandable but is teachable too. 
+* At the moment he can't categorise how the severity if increasing water levels, he just knows when flooding gets unmanageable 
 
-Unpredictable patterns – he doesn't have a log of past water level history, impossible to measure/analyse without sensors and digital tools to display said information and gain insights into possible future behaviour 
+* Impossible to see past behaviour and make predications of if the situation is worsening or improving. 
 
-Needs data to be site specific, with different monitoring stations which he can navigate quickly – only interested in one, not all. 
-
-Non-Goals 
-
-Doesn’t need information on other metrics (an idea of the overall water quality): like pH, only interested in one (water level) 
-
-Doesn’t need to export data, doesn’t need to log-in 
-
-No need for different site comparisons 
-
-No need for an overly complex dashboard 
-
-Instead: Neo wants an intuitive, accessible dashboard that is as easy to understand as it is teach. Neo wants to be able to gain specific information from a specific site in as little steps of possible. Data should be displayed in human-friendly form where patterns are clear (over multiple different time periods) as well as a clear alert system containing history and future predictions to prevent damages to personal possessions in case levels exceed a healthy level. 
+* Neo needs an easy-to-understand dashboard – where water level metrics are easy to access and self-explanatory. No need for further research and data analysis to understand threats. 
 
  
 
-User Stories and Acceptance Criteria 
+### Goals and Successes: 
+
+**Primary Goal:** An intuitive visual system that is easy to teach to other family members, where patterns and trends are easily traceable, live alerts are clear and important data can be located quickly. Neo’s just needs to get specific insights for a small target group (his own household) – so Neo should be able to access specific information from a specific water-monitoring site easily with few buttons clicks.   
+
+### Success Looks Like: 
+
+* A visual main dashboard with a nav-bar that is as easily traceable as it is teachable (explains the information you are reading) – can access different pages in as few steps as possible. 
+
+* Trend mapping in graph form where you can easily see rising/falling values and categorise future behaviours based off past ones as well as anomalies. 
+
+* An interface that even without a mouse you can speedily access all resources through keyboard accessibility functions. 
+
+* Clear indicators for active alerts that require immediate attention. 
+
+* Easy navigation to a specific site, specific time period, specific location in the water source. 
+
+### Constraints and Non-Goals: 
+
+### Constraints: 
+
+* Restricted technology usage – he is sharing one computer with all members of his household. Difficult to access data quickly. 
+
+* He is the most technical skilled in his household – needs a webpage that is not only understandable but is teachable too. 
+
+* Unpredictable patterns – he doesn't have a log of past water level history, impossible to measure/analyse without sensors and digital tools to display said information and gain insights into possible future behaviour 
+
+* Needs data to be site specific, with different monitoring stations which he can navigate quickly – only interested in one, not all. 
+
+### Non-Goals 
+
+* Doesn’t need information on other metrics (an idea of the overall water quality): like pH, only interested in one (water level) 
+
+* Doesn’t need to export data, doesn’t need to log-in 
+
+* No need for different site comparisons 
+
+* No need for an overly complex dashboard 
+
+**Instead:** Neo wants an intuitive, accessible dashboard that is as easy to understand as it is teach. Neo wants to be able to gain specific information from a specific site in as little steps of possible. Data should be displayed in human-friendly form where patterns are clear (over multiple different time periods) as well as a clear alert system containing history and future predictions to prevent damages to personal possessions in case levels exceed a healthy level. 
+
+### User Stories and Acceptance Criteria 
 
 As a resident user, I can navigate an intuitive dashboard view specific metrics for my local monitoring site (in a specific time period) in as few buttons presses as possible. 
 
-AC1 – Few navigation steps: Given I need to quickly gather metrics for water level, when I open the dashboard, then in one click I can select my target site and view its live reading. 
+**AC1 – Few navigation steps:** Given I need to quickly gather metrics for water level, when I open the dashboard, then in one click I can select my target site and view its live reading. 
 
-AC2 – Gain site specific insights easily (time, location, metrics): Given I want more in-depth insights on water level readings, when I use the nav-bar to access the trends page, then in only a few button clicks I can set a specific time period, location and metric to view patterns and past data, then I can use keyboard shortcuts like tab and enter instead of button clicks to quickly access specific readings. 
+**AC2 – Gain site specific insights easily (time, location, metrics):** Given I want more in-depth insights on water level readings, when I use the nav-bar to access the trends page, then in only a few button clicks I can set a specific time period, location and metric to view patterns and past data, then I can use keyboard shortcuts like tab and enter instead of button clicks to quickly access specific readings. 
 
-AC3 – Quick data access: Given I only have a sort time to view data, when I open the dashboard, then  
+**AC3 – Quick data access:** Given I only have a sort time to view data, when I open the dashboard, then  
 
  
 
 As a resident user, I can view past water-levels, analyse their behaviour easily and make informed decisions whether the trend direction is stable, falling or rising in order to prepare for future threats to my household. 
 
-AC1 - Visual Trends in graph format: Given that there exists past data readings for water levels at this specific monitoring site, when I use the nav-bar to get to the trends page, then I can see a colour coded, labelled, intuitive graph containing current readings, past readings, mathematical calculations (like min, max and average) and clear anomalies. 
+**AC1 - Visual Trends in graph format:** Given that there exists past data readings for water levels at this specific monitoring site, when I use the nav-bar to get to the trends page, then I can see a colour coded, labelled, intuitive graph containing current readings, past readings, mathematical calculations (like min, max and average) and clear anomalies. 
 
-AC2 - View trend direction: Given I am on the trends page, when the system performs calculations to gain insight of future behaviour, then a button called “trend direction” clearly shows whether it is rising/falling or stable so that I don't have to spend time analysing past readings and creating predictions for myself. 
+**AC2 - View trend direction:** Given I am on the trends page, when the system performs calculations to gain insight of future behaviour, then a button called “trend direction” clearly shows whether it is rising/falling or stable so that I don't have to spend time analysing past readings and creating predictions for myself. 
 
-AC3 – Inspect different time periods: Given I want to gain an overall sense of how water-levels have changed throughout the year to see how the metric changes (e.g. in different seasons), when I select a time-frame (e.g. hours, days, weeks, months, all), then the graph refreshes and updates with the data for that time period. 
-
- 
+**AC3 – Inspect different time periods:** Given I want to gain an overall sense of how water-levels have changed throughout the year to see how the metric changes (e.g. in different seasons), when I select a time-frame (e.g. hours, days, weeks, months, all), then the graph refreshes and updates with the data for that time period. 
 
 As a resident user, I can view specific metric alerts in real time to know if immediate action should be taken to protect personal belongings. 
 
  
 
-AC1 – View the alert history log: Given I want to see how frequent the water quality issues occur, I can go onto alerts page and look back at the alert history to see whether a recent alert is a one-off or becoming part of a pattern 
+**AC1 – View the alert history log:** Given I want to see how frequent the water quality issues occur, I can go onto alerts page and look back at the alert history to see whether a recent alert is a one-off or becoming part of a pattern 
 
-AC2 -  View active alerts: Given a water quality metric exceeds one of the defined thresholds, I can see it as a ‘latest alert’ on the alerts page that displays exactly which metric is unsafe, the recorded value and how long ago the alert was triggered so I can assess the urgency immediately 
+**AC2 -  View active alerts:** Given a water quality metric exceeds one of the defined thresholds, I can see it as a ‘latest alert’ on the alerts page that displays exactly which metric is unsafe, the recorded value and how long ago the alert was triggered so I can assess the urgency immediately 
 
-AC3 – View alerts for a specific monitoring site: Given I want to see alerts for a specific monitoring site that is in my area, I can use the easily implemented toggle bar to choose the site I want, then all the data that is site specific is displayed 
+**AC3 – View alerts for a specific monitoring site:** Given I want to see alerts for a specific monitoring site that is in my area, I can use the easily implemented toggle bar to choose the site I want, then all the data that is site specific is displayed 
