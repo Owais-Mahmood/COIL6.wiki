@@ -1,16 +1,16 @@
 # Goals
 
-Good action tracking, with assigning and monitoring of previous actions and outcomes. Outcomes of retrospectives feed into future retrospectives. 
+* Good action tracking, with assigning and monitoring of previous actions and outcomes. Outcomes of retrospectives feed into future retrospectives. 
 
-Deep and insightful evaluation of technical decisions and their impact. 
+* Deep and insightful evaluation of technical decisions and their impact. 
 
-Shows awareness of how collaboration evolved over 7 weeks. 
+* Shows awareness of how collaboration evolved over 7 weeks. 
 
-Critical reflection on contribution, challenges, and improvements. 
+* Critical reflection on contribution, challenges, and improvements. 
 
-Insightful evaluation of decisions, challenges, and development.  
+* Insightful evaluation of decisions, challenges, and development.  
 
-Shows critical thinking and connection to future practice. 
+* Shows critical thinking and connection to future practice. 
 
 # Weeks
 
