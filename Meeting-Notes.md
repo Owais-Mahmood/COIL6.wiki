@@ -488,13 +488,275 @@ We also briefly discussed **possible extension ideas** that could be added to th
 Discussed scheduling the next meeting and agreed that the next stage of the project will focus on beginning development and implementing the first programming tasks from the project plan. 
 
 
+
+
 ## 19th March
+
+**Date:** 19th March 2026 
+
+**Time:** 14:15pm – 15:30pm 
+
+**Location:** William Bragg 2.07 
+
+
+### Front-End Design and Ideas: 
+
+The team discussed front-end design ideas for the dashboard, including branding and user interface features. 
+
+We explored potential names and decided on “**Stroomloop**”, an Afrikaans word meaning “flow of current,” to reflect the water monitoring theme and local context of the project. 
+
+We also discussed creating a **logo**, using Canva to develop a clean and professional design for the dashboard. 
+
+
+### User Access and Login System: 
+
+Discussed implementing a login system for specific users such as government or WHO stakeholders. We also agreed to include a “continue as guest” option to ensure accessibility for users who do not wish to log in. 
+
+Work has begun on setting up the front-end login page, including logic to redirect users to the dashboard after authentication. 
+
+
+### Feedback and Documentation: 
+
+We discussed improving our feedback fruits by adding comments under each section where possible to maximise marks. The team also reviewed individual contributions on the whiteboard and looked at each other’s user stories and personas to ensure consistency and quality.  
+
+### Git and Development Workflow: 
+
+The team discussed how to manage version control using Git, including pull, push, and merge processes. There was some concern about using multiple branches, so we agreed to prioritise clear communication within the group chat when making changes to avoid conflicts. 
+
+### Goals for Next Session: 
+
+**Lexi:** Create logo (PNG format), complete feedback fruits and diary, finish implementing “continue as guest” logic 
+
+**Yael:** Integrate logo into login page, complete feedback fruits and diary, begin implementing “continue as guest” logic 
+
+**Owais & Kit:** Begin backend work on data handling (arrays), complete feedback fruits and diary 
+
+
+### Next Meeting: 
+
+The team agreed to meet at **3pm on Tuesday** to review progress and continue development. 
+
+Potential image for website front page? 
+
+<img width="614" height="228" alt="Screenshot 2026-05-08 at 07 55 36" src="https://github.com/user-attachments/assets/69044c8e-fb0f-4279-a35d-14e739e448fc" />
+
+
+
 
 ## 24th March
 
+**Date:** 24th March 2026 
+
+**Time:** 15:00pm – 16:30pm 
+
+**Location:** William Bragg 2.07 
+
+
+### Front-End Development: 
+
+**Lexi** and **Yael** mainly focused on coding and refining the front-end of the system during this meeting. Work completed included: 
+
+ - Finalising the Stroomloop blue branding colour as a reusable variable in the styling 
+
+ - Using a container-fluid layout to improve compatibility across both mobile devices and computers 
+
+ - Adjusting and scaling the login page to improve responsiveness and overall presentation 
+
+ - Researching and writing the welcome page information so that it better reflects the needs of users and the intended user experience 
+
+ - Brainstorming possible taglines for the system 
+
+### Taglines discussed included: 
+
+ - Innovating water monitoring systems for global expansion 
+
+ - Innovating water monitoring systems to help YOU 
+
+ - Clean, safe water for all 
+
+ - Stay informed on the water you’re drinking 
+
+**As a team we selected: **
+> “Know your water, protect your health” 
+
+The login page was also further refined using the previously created template, with the aim of improving the overall layout and visual quality (see below): 
+
+<img width="419" height="217" alt="Screenshot 2026-05-08 at 08 00 26" src="https://github.com/user-attachments/assets/3f12a76d-66e4-49fa-90bd-f677db8ccac8" />
+
+### Dashboard Design: 
+
+We researched examples of other dashboards and used these as inspiration to design our own interface. We agreed that our dashboard should remain unique to our project rather than directly copying existing layouts. 
+
+A rough template for the dashboard was created to support development in the next session. We noted that the layout and structure may still change as additional features or extensions are added later in the project. 
+
+Created idea of a template for the dashboard as seen below:  
+
+<img width="404" height="251" alt="Screenshot 2026-05-08 at 08 00 35" src="https://github.com/user-attachments/assets/e8b4d818-ccbe-40d1-84f0-bc08bd9996d8" />
+
+### Backend Development: 
+
+Backend work also began during this meeting. 
+
+Owais worked on loading the **water quality dataset** into Kotlin data structures so that it can later be processed and displayed in the dashboard. This involved creating code to read the CSV file, convert each row into a structured object and safely handle missing or invalid values without crashing. 
+
+This work provides the foundation for later backend tasks such as filtering readings, generating alerts and connecting the data to the front-end interface. 
+
+### Next Steps: 
+
+The team agreed to continue refining both the front-end and back-end in the next session. Planned next steps include: 
+
+ - Further polishing the login and welcome pages 
+
+ - Continuing development of the dashboard template 
+
+ - Building on the backend data handling so that the dataset can be used within the system 
+
+ - Reviewing how the front-end and back-end components will connect as development progresses 
+
+
+
 ## 26th March
 
+**Date:** 26th March 2026 
+
+**Time:** 14:00pm – 16:30pm 
+
+**Location:** William Bragg Cafe 
+
+ 
+
+### Front-End Design & User Experience (**Lexi & Yael**): 
+
+ - Continued designing and refining the dashboard layout, focusing on usability and structure 
+
+ - Discussed how to differentiate between government and guest users, deciding to implement an export data feature for government users 
+
+ - Developed the concept of expandable live readings, allowing users to click on metrics to better understand what they represent 
+
+ - Explored how backend data will be translated into alerts for users 
+
+ - Used an online gradient generator to finalise the dashboard colour scheme 
+
+ - Applied display: flex to improve layout responsiveness and accessibility across different devices 
+
+ - Continued building front-end pages including: 
+
+    - trends.html 
+
+    - info.html 
+
+    - GuestDashboard.html 
+
+    - Currently act as templates, ready for future integration with backend data 
+
+### Backend Development (**Owais**): 
+
+ - Implemented the CSV data loading system, allowing raw water quality data to be read into the application 
+
+ - Structured the data using a single data class, ensuring each row of data is stored in a clear and organised way 
+
+ - Developed key backend functions: 
+
+     - Filtering readings by site 
+
+     - Filtering alert-triggered readings 
+
+     - Filtering readings by status (e.g. normal, warning, critical) 
+
+ - Tested all functions to ensure they return correct and usable data for future integration with the dashboard 
+
+ 
+
+### System Setup & Support (**Kit**): 
+
+ - Focused on getting the project running correctly, ensuring all files and configurations worked as expected 
+
+ - Assisted with debugging issues, particularly resolving problems with images on the front end 
+
+ - Supported both frontend and backend work by helping test features and troubleshoot errors 
+
+ - Contributed to discussions around implementation and ensured smooth progress across the team 
+
+ 
+
+### Summary: 
+
+ - Established a stronger dashboard structure and design direction 
+
+ - Made solid progress on backend data handling and filtering 
+
+ - Ensured the project is running and testable for future development 
+
+ - Set up front-end templates ready for data integration in upcoming sessions 
+
+
+
 ## Easter
+
+**Date:** Easter 
+
+**Location:** Holidays 
+
+### Summary: 
+
+Easter Holiday check-in where we discuss shared goals set before the holidays, what we’ve achieved so far, questions to the group, what we plan to next in preparation for final sem3 stretch. 
+
+### Achieved so far: 
+
+We feel like we have made substantial progress on both the back and front end of our digital system as well as fine-tuning the user experience and displays. We’ve implemented most core features and serval extension features are currently in construction. As well as this, our group’s communication has been consistently strong, and we’ve recently put together a clear plan for the final weeks to ensure we deliver the exceptional standard we’ve been aiming for. 
+
+ - Introduced Python alongside our other languages to generate Matplotlib PNG ring visuals for all three sites. 
+
+ - Built multiple viewpoints (Government and Guest) 
+
+ - Created programs to read all of the data and categorise it in appropriate ways. 
+
+ - Created detailed plans for the final dashboard design and began implementing key elements. 
+
+ - Implemented UI extensions such as a search bar and other interactive elements. 
+
+ - Created intuitive graphs that you can interact with e.g. close-up inspection and export options. 
+
+ - Evolved API routes for alerts, trends and status (healthy, moderate, critical) summaries 
+
+ - Optimised dataset processing for better performance. 
+
+ - Implemented auto‑refresh, persistent site selection, and live timestamp indicators on the frontend. 
+
+ - Introduced filtering on sites for a developed alert system. 
+
+ - Continued communication and meetings over the Easter period. 
+
+ - Planned our final sprint, including in‑person coding sessions and continued bi‑weekly overview meetings. 
+
+### Questions: 
+
+ - How would we still go about having a different dashboard experience for government stakeholders? 
+
+ - Would the implementation of python-style PNGs cause issues when trying to input it into our HTML and CSS code? 
+
+ - How can we make it more interactive?  
+
+ - How can we include all the information on the dashboard without making it look too intense for the user? (idea of toggles brought up) 
+
+### Next steps: 
+
+ - Start researching how we are going to plan the government viewpoint  
+
+     - What extension functions can we implement – what's actually useful for our project brief – not just what’s impressive 
+
+     - What will the web-page design look like 
+
+     - Log-in – how are we going to make sure that we know it's a government official, shall we add a sign-up feature 
+
+ - Start treating the data as live – not just looking at the last entry, how can we make a system that implementable for all cases not just this one 
+
+ - Developing alerts page – start looking for additional features that we can add to not just replicate the main dashboard page 
+
+ - Trends – make more advanced, toggle feature and colour coding for UI 
+
+ 
+
 
 ## 27th April
 
