@@ -766,6 +766,7 @@ We feel like we have made substantial progress on both the back and front end of
 
 **Location:** William Bragg 2.07 
 
+### Content
 
 In this meeting, we focused on finalising the overall design and layout of the website. We reviewed several design mock-ups and discussed which elements worked well and which did not. This included decisions around: 
 
@@ -797,7 +798,7 @@ The remainder of the meeting was spent working individually on our assigned sect
 **Location:** Bragg Cafe 
 
  
-### Introductions: 
+### Content: 
  
  - Discussed easter work and how everyone thought it went 
 
@@ -818,7 +819,7 @@ The remainder of the meeting was spent working individually on our assigned sect
 **Location:** Bragg Cafe 
 
 
-### Introductions: 
+### Content: 
 
  - Started inspecting Information page 
 
@@ -842,7 +843,7 @@ The remainder of the meeting was spent working individually on our assigned sect
 
 **Location:** Bragg Cafe 
 
-### Introductions: 
+### Content: 
 
  - Added the total readings and total alerts onto the information page for each location 
 
@@ -864,7 +865,7 @@ The remainder of the meeting was spent working individually on our assigned sect
 
 **Location:** Bragg Study Area F2 
 
-### Introduction
+### Content
 
 * Created wiki
 
@@ -880,6 +881,6 @@ The remainder of the meeting was spent working individually on our assigned sect
 
 **Location:** Bragg Study Area F2 
 
-### Introductions
+### Content:
 
 * **Finalising Everything and Submission**
