@@ -328,9 +328,165 @@ We also cleaned up the shared whiteboard after completing our workshop tasks and
 
 ## 09th March
 
+**Date:** 09th March 2026 
+
+**Time:** 11:45am – 13:00pm 
+
+**Location:** William Bragg 2.24 Study Zone 
+
+### Discussion Topics: 
+
+**Personas and User Stories:** The team discussed developing personas and user stories for the system. These will help us better understand our target users and how they will interact with the dashboard. 
+
+**Collaboration with South African Team:** We discussed the hardware that the South African students will be responsible for. As we are less familiar with the specific hardware they will be using, our role will be to focus more on the software, data processing and dashboard aspects while ensuring our work integrates with their hardware setup. 
+
+**Whiteboard Review:** We reviewed the updates made to the shared whiteboard following the individual tasks completed as homework. This helped us consolidate ideas and ensure everyone was aligned on the project direction. 
+
+ 
+
+### Presentation Planning: 
+
+The group began structuring the presentation for the upcoming COIL session. Key points discussed included: 
+
+ - Adjusting the presentation template slightly to better fit our content 
+
+ - Splitting presentation tasks between team members 
+
+ - Deciding the order of slides and the overall presentation flow 
+
+ - Discussing how to effectively include the South African team in the presentation 
+
+We also discussed time constraints and agreed to keep slides visually clear but information-rich, with more detailed explanations delivered verbally during the presentation. The slides will also act as a useful reference to share with Julian and others after the session. 
+
+
+### Communication and Coordination: 
+
+The group discussed creating a separate Teams chat once the presentation is complete so that we can share progress and maintain communication with Julian regarding the project. 
+
+### Next Meeting: 
+
+We agreed to meet again on **Wednesday before the final COIL session.** By that meeting, each team member will have completed their assigned slide section. During the meeting we will review all slides together, identify any gaps and finalise the presentation. 
+
+### Assigned Tasks: 
+
+ - Lexi: Timeline diagram for the project plan 
+
+ - Yael: User experience approach 
+
+ - Owais: Data approach 
+
+ - Kit: Solution architecture 
+
+ - Kingsley: Hardware overview
+
+
+
 ## 12th March
 
+**Date:** 12th March 2026 
+
+**Time:** 12:00pm – 12:30pm 
+
+**Location:** Microsoft Teams Meeting 
+
+
+### Review of COIL Workshops: 
+
+The team discussed the overall experience of the COIL workshops and reviewed the feedback provided by Julian. We reflected on what worked well during the sessions and how we can apply the feedback to improve our project moving forward. 
+
+### Project Direction and Design Considerations: 
+
+The group discussed making the project more mobile-oriented, as this would improve accessibility and usability for users who may primarily access the system through mobile devices. We also discussed accessibility improvements, including: 
+
+ - Ensuring the colour scheme is colour-blind compatible 
+
+ - Considering a grey-scale or colour toggle option as an accessibility feature 
+
+ - Supporting keyboard accessibility for navigation 
+
+Also suggested including a dedicated accessibility section in the project summary to highlight these considerations. 
+
+
+### Progress and Next Steps: 
+
+Reviewed progress made during the week and discussed upcoming tasks. There was a strong emphasis on beginning the programming phase next week to ensure steady development progress. To support this, we agreed to: 
+
+ - Create **Git repositories and tasks** to organise development work 
+
+ - Assign **specific programming responsibilities** to team members 
+
+
+### Feedback Fruits: 
+
+Discussed completing the feedback fruits activity and agreed that these should be developed as thoroughly as possible, as they contribute straightforward marks. We will also share our responses with each other to ensure they are clear and well-developed. 
+
+
+### Goals for the Next Session: 
+
+For the next meeting, we’ll focus on finalising personas and user stories for different stakeholders. Assigned roles: 
+
+ - Lexi: Local Government 
+
+ - Owais: Central Government 
+
+ - Yael: Farmer, WHO 
+
+ - Kit: Local Resident 
+
+
+
+
 ## 16th March
+
+**Date:** 16th March 2026 
+
+**Time:** 11:45am – 13:00pm 
+
+**Location:** William Bragg 2.24 Study Zone 
+
+ 
+### User Stories and Personas: 
+
+We reviewed each of our **personas and user stories**, making sure they followed the correct structure based on the marking criteria used in previous projects. We discussed how to clearly link the personas to system features and ensure the acceptance criteria were specific and testable. 
+
+
+### Project Organisation and Task Planning: 
+
+We began organising the **GitHub repository** for the project. Within the Projects section of the repo, we broke down the main programming tasks that will need to be completed during development. 
+
+We also discussed potential issues with using GitHub Projects and considered how best to structure the task list for the project moving forward. 
+
+
+### Repository Setup: 
+
+Several setup tasks were completed to prepare the repo for development: 
+
+ - Created a **GitHub project board** to manage development tasks 
+
+ - Added tasks based on **the project plan from our presentation **
+
+ - Created **separate branches for front-end and back-end development** 
+
+ - Discussed whether future branches should be created **per person** or **per task** 
+
+The team also added the **initial dataset files** provided in Teams to the GitHub repository and made the first commits to begin the development process. 
+
+### Development Environment: 
+
+We discussed implementing **Gradle into the main branch** so that the build configuration will automatically be available across all branches as development progresses. 
+
+To help maintain clarity during development, we also created a **Code Documentation file in OneDrive**. This document will track what has been implemented in the repo and identify which branches contain specific features. 
+ 
+### Dataset Review:  
+
+The team reviewed the dataset files provided for the project and discussed how these will be used in the system for testing and development of the data processing components. 
+
+We also briefly discussed **possible extension ideas** that could be added to the system once the core functionality has been implemented. 
+
+### Next Steps: 
+
+Discussed scheduling the next meeting and agreed that the next stage of the project will focus on beginning development and implementing the first programming tasks from the project plan. 
+
 
 ## 19th March
 
