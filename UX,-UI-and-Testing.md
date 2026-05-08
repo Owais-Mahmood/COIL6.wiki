@@ -29,6 +29,10 @@ Security tests were also included, verifying that the API handles edge cases gra
 
 A GitHub Actions workflow ([.github/workflows/test.yml](https://github.com/Owais-Mahmood/COIL6/blob/claude/read-repo-lHwjt/.github/workflows/test.yml)) was configured to run the full test suite automatically on every push to any branch. This ensures that all 26 tests (unit and integration) are executed against the latest code whenever changes are pushed, providing continuous verification throughout the remainder of the project.
 
+## Linter
+We used linter to confirm the quality of our code. 
+> ./gradlew ktlintCheck
+allowed us to spot any instances of our code which don't fit with the kotlin standard, and gradually edit them until the build was successful
 
 # Frontend Manual Testing
 As the system approached completion, manual testing was carried out across all pages to verify that the frontend behaved correctly under a range of conditions. Tests covered core user journeys, edge cases such as sites with no active alerts and visual consistency across both guest and government views. Any issues identified during testing were fed back to the relevant team member and resolved before the final submission.
