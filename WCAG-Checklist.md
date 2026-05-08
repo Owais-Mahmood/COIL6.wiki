@@ -8,13 +8,13 @@
 |  | 1.3.2 Meaningful Sequence | A | ✅ | Content order matches logical reading order |
 |  | 1.3.3 Sensory Characteristics | A | ✅ | Instructions do not rely solely on shape, colour, or position |
 |  | 1.3.4 Orientation | AA |  | Content works in both portrait and landscape |
-|  | 1.3.5 Identify Input Purpose | AA |  | Input fields use appropriate autocomplete attributes |
+|  | 1.3.5 Identify Input Purpose | AA | N/A | Input fields use appropriate autocomplete attributes |
 |  | 1.4.1 Use of Colour | A | ✅ | Colour is not the only means of conveying information |
 |  | 1.4.3 Contrast (Minimum) | AA |  | Text contrast meets minimum 4.5:1 ratio |
 |  | 1.4.4 Resize Text | AA |  | Text can be resized up to 200% without loss of content |
 |  | 1.4.5 Images of Text | AA | ✅ | Images of text avoided except for logos |
 |  | 1.4.10 Reflow | AA |  | Content reflows without horizontal scrolling at 320px width |
-|  | 1.4.11 Non-text Contrast | AA |  | UI components and graphics meet contrast requirements |
+|  | 1.4.11 Non-text Contrast | AA | ✅ | UI components and graphics meet contrast requirements |
 |  | 1.4.12 Text Spacing | AA |  | No loss of content when adjusting text spacing |
 |  | 1.4.13 Content on Hover or Focus | AA | ✅ | Hover/focus content is dismissible, hoverable, and persistent |
 |  | 2.1.1 Keyboard | A | ✅ | All interactive elements accessible via keyboard |
@@ -30,16 +30,16 @@
 |  | 2.4.5 Multiple Ways | AA |  | Multiple navigation methods available |
 |  | 2.4.6 Headings and Labels | AA | ✅ | Clear and descriptive headings and labels |
 |  | 2.4.7 Focus Visible | AA | ✅ | Focus indicator is visible at all times |
-|  | 2.5.1 Pointer Gestures | A |  | Complex gestures have simple alternatives |
-|  | 2.5.2 Pointer Cancellation | A |  | Actions can be cancelled or undone |
+|  | 2.5.1 Pointer Gestures | A | N/A | Complex gestures have simple alternatives |
+|  | 2.5.2 Pointer Cancellation | A | ✅ | Actions can be cancelled or undone |
 |  | 2.5.3 Label in Name | A |  | Visible labels match accessible names |
-|  | 2.5.4 Motion Actuation | A |  | Motion-based controls can be disabled |
+|  | 2.5.4 Motion Actuation | A | N/A | Motion-based controls can be disabled |
 |  | 2.5.7 Dragging Movements | AA | ✅ | Drag actions have non-drag alternatives |
-|  | 2.5.8 Target Size (Minimum) | AA |  | Interactive targets meet minimum size requirements |
+|  | 2.5.8 Target Size (Minimum) | AA | ✅ | Interactive targets meet minimum size requirements |
 |  | 3.1.1 Language of Page | A | ✅ | Page language is defined in HTML |
 |  | 3.1.2 Language of Parts | AA | N/A | Language changes are properly marked |
-|  | 3.2.1 On Focus | A |  | No unexpected context change on focus |
-|  | 3.2.2 On Input | A |  | No unexpected context changes on input |
+|  | 3.2.1 On Focus | A | ✅ | No unexpected context change on focus |
+|  | 3.2.2 On Input | A | ✅ | No unexpected context changes on input |
 |  | 3.2.3 Consistent Navigation | AA | ✅ | Navigation is consistent across pages |
 |  | 3.2.4 Consistent Identification | AA | ✅ | Components behave consistently across pages |
 |  | 3.2.6 Consistent Help | A |  | Help mechanisms appear consistently where available |
