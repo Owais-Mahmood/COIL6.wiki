@@ -62,3 +62,24 @@ The information page adopts a slightly different structure with a stronger educa
 Finally, we included dedicated sections for each monitoring site containing more detailed location-specific information and concise summaries of key environmental or geographical characteristics associated with each site. This additional contextual information was intended to help users better understand the significance of the collected readings and how they relate to the surrounding environment.
 
 <img width="577" height="360" alt="Screenshot 2026-05-07 at 18 57 07" src="https://github.com/user-attachments/assets/88bddec6-3d52-48a1-a7ad-c77319d5033e" />
+
+
+# Canva Mock Ups
+We then took our designs to canva, where we used the features provided to create more detailed versions of our designs in order to more accurately see how they would appear on screen.
+
+
+<img width="577" height="360" alt="Screenshot 2026-05-08 at 14 12 51" src="https://github.com/user-attachments/assets/8af591cc-d1e4-4e89-9e41-7620927b4c56" />
+
+<img width="577" height="360" alt="Screenshot 2026-05-08 at 14 13 06" src="https://github.com/user-attachments/assets/4371a99d-a9d4-4a26-9e01-9b8ba481fc72" />
+
+<img width="577" height="360" alt="Screenshot 2026-05-08 at 14 13 20" src="https://github.com/user-attachments/assets/8c8bb773-dbce-4b93-8038-9c0439d99ecd" />
+
+<img width="577" height="360" alt="Screenshot 2026-05-08 at 14 13 20" src="https://github.com/user-attachments/assets/2cefbee9-0c31-418b-85a6-57029139c8d1" />
+
+<img width="577" height="450" alt="Screenshot 2026-05-08 at 14 13 44" src="https://github.com/user-attachments/assets/7bdee012-6a65-4dee-b6b6-3e00a9b0ac0d" />
+
+
+
+
+
+
