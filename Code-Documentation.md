@@ -18,217 +18,155 @@
 
 The first week focused on team formation and early-stage decision making rather than development. In our initial meeting on the 24th of February, the team introduced themselves, discussed individual strengths and agreed on the core working structure for the project. WhatsApp was selected as the primary communication platform for day-to-day messaging, with GitHub agreed upon for version control. We also committed to twice-weekly meetings: 
 
-Mondays and 
+* Mondays
 
-Thursdays 
+* Thursdays 
 
 and agreed that all work would be discussed before merging into the main branch, establishing a collaborative workflow from the outset. 
 
-  
-
 The second meeting on the 26th of February shifted focus to the project domain. Three options were explored in detail: 
 
-Air quality and pollution monitoring 
+* Air quality and pollution monitoring 
 
-Storm monitoring and 
+* Storm monitoring 
 
-Temperature and heat monitoring 
+* Temperature and heat monitoring 
 
 Each was evaluated against criteria including the number of measurable variables, the clarity of severity modelling, potential for extensions and relevance to a varied audience. 
 
- 
-
 Air quality was noted as particularly strong due to its health impact and potential for government-facing reporting features. Storm monitoring was also well received for its range of environmental factors and transferable alert system design. No final decision was made at this stage as the team agreed to seek clarification through the upcoming COIL session before fully committing. 
-
- 
 
 The language debate also began this week. The team acknowledged being more confident in Python, particularly for data visualisation using libraries such as Matplotlib, and questioned whether committing to Kotlin, a less familiar language, was the right choice. Questions were prepared for the COIL session regarding whether Python could be used for the web application and whether mixing languages would be permitted. This was an important early tension, choosing familiarity over structure, and one that would carry into the following weeks before being resolved. 
 
- 
-
 Actions assigned before the next meeting included each member producing a personal project plan covering their proposed environmental focus, initial feature ideas and possible extensions, as well as reviewing the project brief in more detail. 
-
- 
 
 ## Week 02: 
 
 The week opened with a team meeting on the 02nd of March focused on planning the next phase of the project. Progress felt slower than expected as the team was still awaiting confirmation on the environmental focus before fully committing to a direction. Rather than letting this block development entirely, the meeting was used productively to clarify goals: 
 
-Drafting user stories 
+* Drafting user stories 
 
-Researching data sources and 
+* Researching data sources
 
-Deciding how to structure the frontend and backend 
+* Deciding how to structure the frontend and backend 
 
 SQL was discussed as the likely approach for data storage given its suitability for filtering, logging alerts and maintaining historical records; a decision that would later be revisited as the architecture evolved. 
 
- 
-
 The language debate continued this week. The team was still drawn to Python for its familiarity and data visualisation capabilities but was increasingly leaning towards Kotlin due to the available resources and better support for structured web development. A firm decision had not yet been made, but the direction was becoming clearer. 
-
- 
 
 The COIL session on the 05th of March proved to be a turning point. Water quality monitoring was confirmed as the project domain, chosen for its alignment with real-world environmental challenges, the complexity of multi-parameter sensor data  (pH, turbidity, conductivity) and the opportunity to demonstrate a full-stack system spanning backend data processing, API design and dynamic frontend visualisation. 
 
 Each team member was assigned a specific section of the COIL whiteboard: 
 
-Lexi covered the project plan 
+* Lexi covered the project plan 
 
-Yael handled user experience 
+* Yael handled user experience 
 
-Kit focused on solution architecture and data analysis, and 
+* Kit focused on solution architecture and data analysis
 
-Owais was responsible for problem opportunity definition and reflections 
-
-  
+* Owais was responsible for problem opportunity definition and reflections 
 
 The dummy dataset was reviewed during this session to understand the structure, field types and value ranges of the simulated sensor readings the system would process. This was more valuable than expected as the analysis directly informed decisions around data modelling, alert rule design and visualisation logic, and helped establish how raw CSV data would flow through the backend into API responses and ultimately drive frontend components. 
 
- 
-
 Target users were also discussed and refined. The team agreed the system should focus on local South African communities whose livelihoods depend on water access, rather than a tourist-oriented use case. Accessibility considerations were raised with the session facilitator, including the potential for a voiceover feature and multi-language support; both highlighting that the system needed to serve users beyond just those comfortable with technology. 
 
- 
-
 The outcomes of this week fed directly into Week 03: with the domain confirmed, personas and user stories could now be drafted with a real audience in mind, and the dataset review gave the backend development a clear starting point. 
-
- 
 
 ## Week 03: 
 
 Week 03 marked the transition from planning into preparation for development. The meeting on the 09th of March focused on the upcoming COIL presentation and consolidating the work completed individually as homework. Presentation tasks were divided across the team: 
 
-Owais was responsible for the data approach section, covering how the system would ingest, process and serve water quality readings 
+* Owais was responsible for the data approach section, covering how the system would ingest, process and serve water quality readings 
 
-Lexi handled the project timeline 
+* Lexi handled the project timeline 
 
-Yael covered user experience 
+* Yael covered user experience 
 
-Kit focused on solution architecture and Kingsley prepared the hardware overview in collaboration with the Fort Hare students 
+* Kit focused on solution architecture and Kingsley prepared the hardware overview in collaboration with the Fort Hare students 
 
-This division reflected an emerging pattern in how the team was naturally splitting responsibilities: frontend design gravitating towards Lexi and Yael, backend and data work towards Owais and Kit. 
-
- 
+This division reflected an emerging pattern in how the team was naturally splitting responsibilities: **frontend** design gravitating towards **Lexi and Yael**, **backend** and **data work** towards **Owais and Kit**. 
 
 The collaboration with the South African team was also discussed more concretely this week. Given that Fort Hare students were responsible for the physical hardware and sensor setup, the Leeds team agreed to focus on the software layer (data processing, API design and the dashboard interface) while ensuring our work would integrate cleanly with their hardware output. This was an important boundary to establish early as it shaped what our system needed to receive and how it needed to behave. 
 
 The 12th of March meeting followed the COIL session and focused on reviewing Julian's feedback and agreeing next steps. Several accessibility and design improvements were discussed, including a colour-blind compatible colour scheme, a greyscale toggle option and keyboard navigation support. While not all of these were ultimately implemented in the final system, they shaped early design thinking: 
 
-The blue-dominant colour scheme was chosen in part for its clarity, and 
+* The blue-dominant colour scheme was chosen in part for its clarity 
 
-A container-fluid layout was later adopted to improve responsiveness across different screen sizes. 
-
- 
+* A container-fluid layout was later adopted to improve responsiveness across different screen sizes. 
 
 The team also agreed that programming needed to begin properly in the following week and that GitHub tasks and repositories should be set up to organise the work. Persona assignments were also finalised. 
 
-  
-
 The 16th of March meeting delivered on those commitments. The GitHub repository was properly structured: 
 
-A project board was created 
+* A project board was created 
 
-Development tasks were added from the project plan, and 
+* Development tasks were added from the project plan
 
-Separate folders were created for frontend and backend development. 
+* Separate folders were created for frontend and backend development. 
 
-The team debated whether future files should be created per person or per task, ultimately agreeing that task-based files would be cleaner as the codebase grew. Gradle was implemented into the main branch so the build configuration would be available across all branches from the start. The dataset files were added to the repository and first commits were made, officially beginning the development phase. 
-
- 
+The team debated whether future files should be created per person or per task, ultimately agreeing that task-based files would be cleaner as the codebase grew. Gradle was implemented into the main branch so the build configuration would be available across all branches from the start. The dataset files were added to the repository and first commits were made, **officially beginning the development phase.**
 
 The team also formalised their Git approach this week. Rather than using feature branches, the team agreed to work on a shared main branch with the expectation that all significant changes would be discussed before being committed, and that the project board would be used to signal what each person was actively working on to prevent conflicts. 
 
- 
-
 A shared code documentation file was also created in OneDrive this week to track what had been implemented and which branches contained which features. A lightweight but effective way of maintaining visibility across the team as parallel development began. 
-
- 
 
 ## Week 04: 
 
 Week 4 was the most productive week so far, with the team splitting into clear frontend and backend workstreams for the first time and making significant progress on both simultaneously. 
 
- 
-
 The 19th of March meeting established the project's identity. The name Stroomloop was agreed upon (an Afrikaans word meaning "flow of current") chosen to reflect both the water monitoring theme and the South African context of the project. A logo was planned using Canva. The login system was also designed this week with stakeholder access levels in mind, agreeing on a government-specific protected view alongside a "continue as guest" option to ensure accessibility for general users. This dual-access model would become a defining feature of the system's architecture. 
 
- 
-
-On the frontend, Lexi and Yael led work on the login page, branding and early dashboard templates. The Stroomloop blue was finalised as a reusable CSS variable to ensure colour consistency across all pages. A container-fluid layout was also adopted to ensure compatibility across both mobile and desktop devices (a direct response to the accessibility discussion from Week 3). Several taglines were brainstormed before the team agreed on "Know your water, protect your health." 
-
- 
-
- 
-
- 
-
- 
+On the frontend, **Lexi** and **Yael** led work on the login page, branding and early dashboard templates. The Stroomloop blue was finalised as a reusable CSS variable to ensure colour consistency across all pages. A container-fluid layout was also adopted to ensure compatibility across both mobile and desktop devices (a direct response to the accessibility discussion from Week 3). Several taglines were brainstormed before the team agreed on "Know your water, protect your health." 
 
 Wireframe diagrams were also produced to plan component placement and navigation flow before implementation began. These were shared with people outside the team for early feedback. Comments focused on whether the navigation flow was intuitive and what the alert colour coding meant to someone unfamiliar with the system. This fed into the decision to label status badges with text (Warning, Critical) as well as colour, ensuring the system communicated clearly without relying on colour alone. 
 
- 
-
 Four frontend page templates were created: 
 
-trends.html, 
+* trends.html, 
 
-info.html, 
+* info.html, 
 
-GuestDashboard.html and 
+* GuestDashboard.html
 
-The login page: establishing the navigational scope of the system 
-
- 
+* The login page: establishing the navigational scope of the system 
 
 The backend data layer was led by Owais. The first major technical decision was how to structure the dataset in memory. Rather than creating separate arrays for each column, a single Kotlin data class: WaterQualityReading, was implemented where each object represents one complete row of the CSV. This approach was chosen for several reasons: 
 
-Separate arrays would need to stay perfectly index-aligned which is error-prone and difficult to maintain 
+* Separate arrays would need to stay perfectly index-aligned which is error-prone and difficult to maintain 
 
-If new sensor fields were added multiple arrays would need updating whereas a single data class requires only one change 
+* If new sensor fields were added multiple arrays would need updating whereas a single data class requires only one change 
 
-Object-based data handling reflects how real backend systems typically work. 
+* Object-based data handling reflects how real backend systems typically work. 
 
 A CSV parser was implemented to read the file line by line, skip the header and convert each row into a structured object. Helper functions were added to handle missing or malformed values safely (defaulting to zero rather than crashing) which proved important given the dataset contained some invalid entries. 
 
-  
-
 Once the data was loading correctly, three filtering functions were implemented: 
 
-getReadingsForSite() to filter by location, 
+* getReadingsForSite() to filter by location, 
 
-getAlertReadings() to return only alert-triggered rows and 
+* getAlertReadings() to return only alert-triggered rows and 
 
-getReadingsByStatus() to filter by normal, warning or critical 
-
- 
-
- 
+* getReadingsByStatus() to filter by normal, warning or critical  
 
 Kit focused on getting the project running correctly during this period, resolving image rendering issues on the frontend and supporting debugging across both workstreams. Case and whitespace normalisation was applied to all backend comparisons to prevent mismatches from inconsistent input formatting, and each function was tested directly in main() to confirm correct output before any API integration. 
 
- 
-
 The 27th of March meeting brought the team together to finalise the design direction after reviewing mock-ups. Layout, colour scheme and overall user experience were agreed upon as a group before work was divided: 
 
-Owais took ownership of the dashboard, 
+* Owais took ownership of the dashboard,
 
-Kit took the alerts page and 
+* Kit took the alerts page
 
-Lexi and Yael continued on the information page 
+* Lexi and Yael continued on the information page
 
 This was the clearest task allocation the team had established so far and reflected a more mature approach to parallel development. 
 
- 
+**Retrospective**: The team held a retrospective at the end of Week 4 to review how the first full development sprint had gone. What worked well: 
 
-Retrospective: The team held a retrospective at the end of Week 4 to review how the first full development sprint had gone. What worked well: 
-
-Splitting into clear frontend and backend workstreams had kept momentum high, and both sides had produced tangible outputs by the end of the week. 
+* Splitting into clear frontend and backend workstreams had kept momentum high, and both sides had produced tangible outputs by the end of the week. 
 
 What to improve: 
 
-Some pages had been developed in parallel without cross-referencing, leading to minor inconsistencies in layout and colour that needed correcting. The team agreed to do a brief sync at the start of each session to check alignment before beginning independent work. 
-
- 
+* Some pages had been developed in parallel without cross-referencing, leading to minor inconsistencies in layout and colour that needed correcting. The team agreed to do a brief sync at the start of each session to check alignment before beginning independent work. 
 
 ## Week 05: 
 
@@ -240,9 +178,7 @@ On the backend, Owais resolved a persistent Gradle configuration issue that had 
 
 A key action this week was agreeing on a shared file structure for the frontend so that Lexi, Yael, and Kit could work on separate pages without creating merge conflicts. This coordination, discussed in the weekly standup, shaped how subsequent contributions were distributed. 
 
- 
-
-Easter Period: 
+## Easter Period: 
 
 The Easter break was more active than anticipated. Early in the period, the team collectively explored using Python to generate chart visualisations as PNG images server-side, which would then be served through the Ktor backend. 
 
