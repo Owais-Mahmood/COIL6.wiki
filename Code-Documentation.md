@@ -144,7 +144,7 @@ A shared code documentation file was also created in OneDrive this week to track
 
  
 
-Week 04: 
+## Week 04: 
 
 Week 4 was the most productive week so far, with the team splitting into clear frontend and backend workstreams for the first time and making significant progress on both simultaneously. 
 
