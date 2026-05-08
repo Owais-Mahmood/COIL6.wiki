@@ -16,7 +16,7 @@ Tests covered normal cases, edge cases (empty lists, no matches), and input norm
 
 ## Integration Testing
 
-Integration tests were written using Ktor's built-in test engine (testApplication) in a separate file IntegrationTests.kt in the same directory as the unit tests. These tests verify the full HTTP layer — routing, JSON serialisation, and business logic — working together end-to-end without starting a real server. The following endpoints were tested:
+Integration tests were written using Ktor's built-in test engine (testApplication) in a separate file IntegrationTests.kt in the same directory as the unit tests. These tests verify the full HTTP layer (routing, JSON serialisation, and business logic) working together end-to-end without starting a real server. The following endpoints were tested:
 
 * /alerts — returns correct alert count
 * /alerts/{siteId} — returns correct count for a specific site
