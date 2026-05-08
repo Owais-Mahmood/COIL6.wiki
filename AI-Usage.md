@@ -1,0 +1,4 @@
+# Strategy
+As a group we used AI throughout our project efficiently and appropriately, letting it aid us with certain aspects of research such as successful past dashboards, explaining css errors when we had issues with formatting, understanding values in our code (such as whats the difference between..., while still ensuring that any code we created was our own. The majority of our coding research was done via w3schools where we identified patterns, structure blocks and specific coding terminology to both expand our coding knowledge in Kotlin, HTML, CSS and JavaScript and also improving our coding efficiency (learning how to write code in the least amount of lines).
+
+tbc
