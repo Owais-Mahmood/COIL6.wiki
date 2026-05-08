@@ -31,7 +31,9 @@ A GitHub Actions workflow ([.github/workflows/test.yml](https://github.com/Owais
 
 ## Linter
 We used linter to confirm the quality of our code. 
-> ./gradlew ktlintCheck
+~~~
+ ./gradlew ktlintCheck 
+~~~
 allowed us to spot any instances of our code which don't fit with the kotlin standard, and gradually edit them until the build was successful
 
 # Frontend Manual Testing
