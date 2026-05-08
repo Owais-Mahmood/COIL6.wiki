@@ -182,17 +182,13 @@ A key action this week was agreeing on a shared file structure for the frontend 
 
 The Easter break was more active than anticipated. Early in the period, the team collectively explored using Python to generate chart visualisations as PNG images server-side, which would then be served through the Ktor backend. 
 
- 
-
 Yael and Lexi investigated what this would look like for the trends page, while Kit tested whether the generated images could be embedded cleanly into the existing HTML layout. The approach initially seemed promising (Python's matplotlib library offered quick results) but the team reversed the decision after identifying two blockers: 
 
-The images were static and couldn't respond to user interaction, and 
+* The images were static and couldn't respond to user interaction, and 
 
-Introducing a Python subprocess into the Ktor server added deployment complexity the team wasn't confident managing under time pressure 
+* Introducing a Python subprocess into the Ktor server added deployment complexity the team wasn't confident managing under time pressure 
 
 The decision to abandon Python and handle data visualisation purely in JavaScript was made collaboratively and is worth noting as an example of a technical pivot driven by practical constraints rather than preference. 
-
- 
 
 Once that decision was made, development momentum increased across all areas. Owais extended the API significantly: adding endpoints for trends data, alert type breakdowns, dashboard summary cards, weather data integration, and a verdict strip that summarised site status at a glance. A performance fix was also applied to how readings were queried, reducing response time noticeably on larger datasets. 
 
@@ -204,33 +200,21 @@ Meanwhile, Lexi and Yael pushed forward on the information page and worked to ma
 
 With the backend API stable and the core frontend pages taking shape, Week 6 shifted the team's focus towards differentiation and polish. A key design decision made early in the week was to split the dashboard and alerts pages into two distinct versions: 
 
-One for general (guest) users and 
+* One for general (guest) users
 
-One for government users. 
+* One for government users 
 
 Lexi and Yael led the frontend work on this separation, adapting the guest-facing pages to prioritise accessibility and clear communication, while introducing government-specific elements including an Official Access badge, a logout button, and an Exports & Insights navigation pill. The distinction mattered because the two audiences have different needs: a guest user wants to understand whether their local water supply is safe, while a government user needs to act on precise technical readings and regulatory context. 
 
- 
-
 Kit worked on the alerts page during this period, refining how active alerts were displayed and ensuring status badges (warning and critical) rendered correctly across different screen sizes. Debugging support remained an ongoing contribution and Kit was able to catch several issues with how API responses were being parsed in the frontend, particularly around timestamp formatting. 
-
- 
 
 The working system was also shown to several people outside the team during this period. Feedback highlighted that some users instinctively tried to navigate backwards using the browser back button rather than the navbar, and that the distinction between guest and government access was not immediately obvious from the login screen. In response, the team ensured the navbar was present and consistent across all pages and reviewed the login page copy to make the two access options clearer. 
 
-  
-
 Owais addressed a number of integration issues that had surfaced as all the pages came together. A CSS variable (--blue) was missing from the government information page's root block, causing the logout button to render in black rather than the expected brand colour (a small bug but one that had gone unnoticed until the page was viewed end-to-end). Nav links on the government information page were also pointing to guest routes rather than government ones, which was corrected. These kinds of cross-page consistency issues are easy to introduce when development is distributed across multiple people and pages are being worked on simultaneously; catching them required the whole team to actually navigate through the application as a user would. 
-
- 
 
 A technical decision worth recording this week was the approach taken for the "What to do" and "Who to contact" panels on the government alerts page. Rather than duplicating the guest page content, the team replaced them with a Response Protocol card (using regulatory language appropriate for a government user) and a static SANS 241:2015 Thresholds reference card. The thresholds card required no API call as it displays fixed warning and critical ranges for each water quality metric as coloured pills. Choosing a static reference over a dynamic one was deliberate: the SANS 241 standard doesn't change frequently, and a static card is faster to render and simpler to maintain. 
 
- 
-
-Retrospective: The second retrospective was held at the end of Week 6. The government and guest split was identified as a success! The differentiated experience clearly served both audiences better than a single shared page would have. However, the integration bugs found this week (the missing CSS variable, the incorrect nav routing) highlighted that cross-page testing was happening too late. The team agreed that going forward, all new pages should be navigated end-to-end by at least one other team member before being considered complete, rather than relying on the original developer to catch their own errors. 
-
- 
+**Retrospective**: The second retrospective was held at the end of Week 6. The government and guest split was identified as a success! The differentiated experience clearly served both audiences better than a single shared page would have. However, the integration bugs found this week (the missing CSS variable, the incorrect nav routing) highlighted that cross-page testing was happening too late. The team agreed that going forward, all new pages should be navigated end-to-end by at least one other team member before being considered complete, rather than relying on the original developer to catch their own errors. 
 
 ## Week 07: 
 
@@ -238,18 +222,12 @@ The final week of active development was focused on testing, documentation, and 
 
 Having unit tests at this stage served two purposes: 
 
-Verifying that the data processing logic handled edge cases correctly (null fields, whitespace in status strings, empty datasets), and 
+* Verifying that the data processing logic handled edge cases correctly (null fields, whitespace in status strings, empty datasets)
 
-Producing evidence of testing discipline for the project submission 
-
- 
+* Producing evidence of testing discipline for the project submission 
 
 Lexi and Yael completed final styling passes on the guest-facing pages, ensuring the dashboard, alerts, and information pages were visually consistent. Yael also reviewed the navbar across all pages to confirm that routing was correct and that no links pointed to the wrong version of a page. A check that had caught issues in Week 6 and was worth repeating after further changes. 
 
- 
-
 Kit supported final testing by working through the application across different scenarios, including sites with no active alerts, sites with only warning-level readings, and the edge case of a site returning no data at all. Identifying how the frontend handled these gracefully, or didn't, allowed the team to add appropriate fallback messages before the submission deadline. 
-
- 
 
 Reflecting on the project as a whole, the main lesson the team took forward was that frontend-backend integration requires earlier coordination than the team initially planned for. Several bugs in Week 6 could have been caught sooner if the two sides of the system had been tested together from an earlier point. The decision to split the frontend into government and guest variants also added scope mid-project; while the result was stronger, it required rework that could have been avoided with upfront planning. For future projects, defining audience-specific requirements at the start rather than adapting a single design later would save time and reduce the risk of inconsistency. 
