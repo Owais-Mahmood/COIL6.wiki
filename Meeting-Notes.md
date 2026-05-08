@@ -858,3 +858,28 @@ The remainder of the meeting was spent working individually on our assigned sect
 
 ## 07th May
 
+**Date:** 7th May 2026 
+
+**Time:** 10:00am - 17:00pm
+
+**Location:** Bragg Study Area F2 
+
+### Introduction
+
+* Created wiki
+
+* finalised commenting code
+
+* started poster pitch
+
+## 08th May
+
+**Date:** 8th May 2026 
+
+**Time:** 07:00am - 17:00pm
+
+**Location:** Bragg Study Area F2 
+
+### Introductions
+
+* **Finalising Everything and Submission**
