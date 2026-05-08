@@ -114,7 +114,7 @@ We went over Lexi’s plan and compared different options. Air quality was discu
        - It would also allow us to focus on a varied audience (e.g., commuters, schools, councils). There is also potential for a strong narrative around commuters in major cities versus smaller towns. 
 
  
-### Storm Monitoring (Kit’s Plan): 
+### Storm Monitoring (Kit’s Plan): 
 
 Kit presented his storm monitoring idea. We liked: 
 
@@ -185,7 +185,7 @@ The team agreed that before moving into implementation, we need to focus on:
 
  - Drafting user stories 
 
- - Clarifying where and how we will collect environmental data - *homework 
+ - Clarifying where and how we will collect environmental data - homework 
 
  - Deciding how to structure frontend and backend dynamically 
 
@@ -195,7 +195,7 @@ It was agreed that Julian’s message will be resent on Teams to seek clarificat
 
 We also discussed improving our technical skills in webpage creation, particularly depending on which language/framework we choose. 
 
-For** Thursday 5th,** each member will: 
+For **Thursday 5th**, each member will: 
 
  - Research potential online databases where environmental data is stored 
 
@@ -463,7 +463,7 @@ Several setup tasks were completed to prepare the repo for development:
 
  - Created a **GitHub project board** to manage development tasks 
 
- - Added tasks based on **the project plan from our presentation **
+ - Added tasks based on the **project plan from our presentation**
 
  - Created **separate branches for front-end and back-end development** 
 
@@ -576,7 +576,7 @@ Potential image for website front page?
 
  - Stay informed on the water you’re drinking 
 
-**As a team we selected: **
+**As a team we selected:**
 > “Know your water, protect your health” 
 
 The login page was also further refined using the previously created template, with the aim of improving the overall layout and visual quality (see below): 
@@ -701,7 +701,7 @@ The team agreed to continue refining both the front-end and back-end in the next
 
 Easter Holiday check-in where we discuss shared goals set before the holidays, what we’ve achieved so far, questions to the group, what we plan to next in preparation for final sem3 stretch. 
 
-### Achieved so far: 
+### Achieved so far: 
 
 We feel like we have made substantial progress on both the back and front end of our digital system as well as fine-tuning the user experience and displays. We’ve implemented most core features and serval extension features are currently in construction. As well as this, our group’s communication has been consistently strong, and we’ve recently put together a clear plan for the final weeks to ensure we deliver the exceptional standard we’ve been aiming for. 
 
