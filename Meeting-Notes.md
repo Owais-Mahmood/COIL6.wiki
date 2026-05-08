@@ -760,11 +760,101 @@ We feel like we have made substantial progress on both the back and front end of
 
 ## 27th April
 
+**Date:** 27th March 2026 
+
+**Time:** 12:00pm – 16:00pm 
+
+**Location:** William Bragg 2.07 
+
+
+In this meeting, we focused on finalising the overall design and layout of the website. We reviewed several design mock-ups and discussed which elements worked well and which did not. This included decisions around: 
+
+ - Layout 
+
+ - Colour Scheme 
+
+ - Overall User Experience 
+
+As part of this process, we agreed to adjust aspects such as the background colour and general styling to create a more consistent and visually appealing interface. 
+
+Once a shared design direction was established, we divided the work across the team to ensure efficient progress: 
+
+ - Owais: Dashboard 
+
+ - Kit: Alerts 
+
+ - Yael and Lexi: Information 
+
+The remainder of the meeting was spent working individually on our assigned sections, applying the agreed design choices and beginning implementation. This allowed each member to make progress while maintaining consistency with the overall design of the website. 
+
+
 ## 29th April
+
+**Date:** 29th April 2026 
+
+**Time:** 12:00pm – 4:00pm 
+
+**Location:** Bragg Cafe 
+
+ 
+### Introductions: 
+ 
+ - Discussed easter work and how everyone thought it went 
+
+ - Started implementing real-time data/readings 
+
+ - Developed a new angle for the UI design to ensure it looked professional 
+
+ - Discussed previous python failures when creating pngs – when dealing with real-time issues 
+
+
 
 ## 01st May
 
+**Date:** 1st May 2026 
+
+**Time:** 12:00pm – 4:00pm 
+
+**Location:** Bragg Cafe 
+
+
+### Introductions: 
+
+ - Started inspecting Information page 
+
+ - Implemented linear gradient, scales to show the regions of critical, healthy and warning for each category in the data we have presented 
+
+ - Researched how to explain the data clearly to the users – i.e what does a high/low pH mean for farmers, residents etc .. and how can they see visually if it is in the healthy, moderate, critical bounds 
+
+ - Added toggle feature to ensure we could incorporate real time readings as an example on each of the scales (for each location) 
+
+ - Further work on the dashboard – how can we improve it, make it look nicer 
+
+ - A new design was created for the dashboard that we brainstormed on, followed this hand drawn design carefully and made further updates like implementing the stroomloop logo 
+
+ - Researched information on the different sites and decided how we wanted to represent total alerts and readings for each individual site 
+
 ## 04th May
+
+**Date:** 4th May 2026 
+
+**Time:** 12:00pm – 4:00pm 
+
+**Location:** Bragg Cafe 
+
+### Introductions: 
+
+ - Added the total readings and total alerts onto the information page for each location 
+
+ - Created an infographic for the main dashboard page using an outline of South Africa and displaying the different streams onto it.  
+
+ - Noticed problems with total dashboard – people were using different bounds for healthy, moderate, critical. Noticed this when editing information. Created a java script file containing a function which could be used globally across webpages 
+
+ - The gradient in the information was wrong – the colouring didn't reflect the bounds – green spanned above set bounds – had to individually tweak the front-end code to reflect this properly  
+
+ - Tested the government login with a dummy login handle and then began creating the government dashboard that contained slightly different features including a export and report page 
+
+ - Created an exportable .csv file  
 
 ## 07th May
 
